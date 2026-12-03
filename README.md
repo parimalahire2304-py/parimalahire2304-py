@@ -48,7 +48,7 @@
 |:---|:---|
 | **Programming Languages** | <img src="https://skillicons.dev/icons?i=python,java" height="45" /> |
 | **Databases** | <img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres" height="45" /> |
-| **Data Science & Analysis** | <img src="https://skillicons.dev/icons?i=numpy,pandas,scipy" height="45" /> |
+| **Data Science & Analysis** | <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" /> <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" /> <img src="https://img.shields.io/badge/SciPy-0C55A5?style=for-the-badge&logo=scipy&logoColor=white" /> |
 | **Data Visualization** | <img src="https://skillicons.dev/icons?i=matplotlib" height="45" /> <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logoColor=white" height="35" /> <img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" height="35" /> <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" height="35" /> |
 | **Machine Learning & Deep Learning** | <img src="https://skillicons.dev/icons?i=sklearn,tensorflow,keras,pytorch,opencv" height="45" /> |
 | **Development & Version Control** | <img src="https://skillicons.dev/icons?i=git,github" height="45" /> |
