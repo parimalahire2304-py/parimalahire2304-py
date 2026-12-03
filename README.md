@@ -51,7 +51,6 @@
 | **Data Science & Analysis** | <img src="https://skillicons.dev/icons?i=numpy,pandas,scipy" height="45" /> |
 | **Data Visualization** | <img src="https://skillicons.dev/icons?i=matplotlib" height="45" /> <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logoColor=white" height="35" /> <img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" height="35" /> <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" height="35" /> |
 | **Machine Learning & Deep Learning** | <img src="https://skillicons.dev/icons?i=sklearn,tensorflow,keras,pytorch,opencv" height="45" /> |
-| **ML Tools** | <img src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white" height="35" /> |
 | **Development & Version Control** | <img src="https://skillicons.dev/icons?i=git,github" height="45" /> |
 | **Design & Creative Tools** | <img src="https://skillicons.dev/icons?i=figma,canva" height="45" /> <img src="https://img.shields.io/badge/Adobe_Lightroom-31A8FF?style=for-the-badge&logo=adobelightroom&logoColor=white" height="35" /> |
 
