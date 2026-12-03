@@ -40,7 +40,6 @@
 - 🏆 GATE 2026 Qualified – Data Science & Artificial Intelligence (Score: 317).
 - 🎯 Aspiring Data Scientist and AI/ML Engineer.
 
-https://www.deviantart.com/kirokaze/art/Wallpaper-Engine-910182823
 ---
 
 ## 🛠️ Tech Stack
