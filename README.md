@@ -40,13 +40,11 @@
 - 🏆 GATE 2026 Qualified – Data Science & Artificial Intelligence (Score: 317).
 - 🎯 Aspiring Data Scientist and AI/ML Engineer.
 
+
 <p align="center">
-  <img
-    src="assets/kirokaze-art.gif"
-    width="100%"
-    alt="Pixel Art Animation"
-  />
+  <img src="./assetskirokaze-art.gif" width="100%" alt="Kirokaze Pixel Art">
 </p>
+
 
 ---
 
