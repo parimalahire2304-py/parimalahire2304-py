@@ -5,7 +5,7 @@
 
 <div align="center">
 
-# Hi, I'm Parimal Ahire 👋
+# Hi, I'm Parimal Ahire 😊
 
 ### Data Science Enthusiast | AI/ML Developer | Python Programmer
 
