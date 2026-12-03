@@ -37,7 +37,7 @@
 - 🤖 Building AI-powered applications and Machine Learning models using Python, Scikit-learn, XGBoost, and TensorFlow.
 - 📊 Interested in Data Science, Predictive Analytics, Deep Learning, and Intelligent Systems.
 - 🌱 Currently exploring Generative AI, LLMs, RAG, and AI Agents.
-- 🏆 GATE 2026 Qualified – Data Science & Artificial Intelligence (Score: 317).
+- 🏆 GATE 2026 Qualified – Data Science & Artificial Intelligence.
 - 🎯 Aspiring Data Scientist and AI/ML Engineer.
 
 
